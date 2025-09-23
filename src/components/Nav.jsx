@@ -71,7 +71,7 @@ function Nav() {
       {/* for onclick menu */}
 
       {menu && (
-        <div className="lg:hidden bg-black text-white flex items-center flex-col border-t-1 border-white gap-2 py-4">
+        <div className="lg:hidden bg-black text-white flex items-center flex-col border-t-1 border-white gap-2 py-4 fixed top-[6rem] w-full">
           <h2>Submit a request</h2>
           <hr className="border-.5 border-white w-[50%]" />
           <h2>Sign in</h2>
